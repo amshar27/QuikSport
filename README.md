@@ -1,6 +1,11 @@
 # QuikSport
 
-A cross-platform Flutter app for badminton court booking, backed by [Supabase](https://supabase.com/). Targets Android, iOS, Web, Windows, macOS, and Linux.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-3.8.1-0175C2?logo=dart&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres-3FCF8E?logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+A cross-platform Flutter app for badminton court booking, backed by [Supabase](https://supabase.com/). Targets Android, iOS.
 
 ## Features
 
